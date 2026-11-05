@@ -1,4 +1,4 @@
-# Left Knee fNIRS MI Dataset
+# fNIRS during motor imagery of the left knee (Khan et al. 2025)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -53,3 +53,10 @@ This dataset contains functional near-infrared spectroscopy (fNIRS) signals reco
 - 164 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
 - Condition labels found by the census (in the release files; not necessarily in events.tsv): 0; 1; 2.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/figshare_29983828/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
+- sourcedata/paper/10.3389_frobt.2025.1695169.pdf: open-access PDF of the paper (CC-BY).

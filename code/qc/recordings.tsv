@@ -1,0 +1,13 @@
+file	subject	n_channels	layout_sig	sci_median	cardiac_frac_median	pct_channels_flat_gt50	pct_channels_nan_gt50	pct_channels_saturated_gt5	log10_median_sd	z_sci_median	z_cardiac_frac_median	z_log10_median_sd
+sub-01/nirs/sub-01_task-motorimagery_nirs.snirf	01	40	b304ff4d4316	0.771333	0.219069	0.0	0.0	0.0	-4.11541	-2.43	-0.03	-1.0
+sub-03/nirs/sub-03_task-motorimagery_nirs.snirf	03	40	b304ff4d4316	0.736061	0.0677962	0.0	0.0	0.0	-3.75007	-2.95	-1.33	-0.01
+sub-07/nirs/sub-07_task-motorimagery_nirs.snirf	07	40	b304ff4d4316	0.866487	0.120283	0.0	0.0	0.0	-3.74277	-1.06	-0.88	0.01
+sub-09/nirs/sub-09_task-motorimagery_nirs.snirf	09	40	b304ff4d4316	0.987423	0.226801	0.0	0.0	0.0	-3.46829	0.7	0.03	0.75
+sub-10/nirs/sub-10_task-motorimagery_nirs.snirf	10	40	b304ff4d4316	0.663105	0.203848	0.0	0.0	0.0	-3.97943	-4.0	-0.16	-0.63
+sub-11/nirs/sub-11_task-motorimagery_nirs.snirf	11	40	b304ff4d4316	0.330647	0.189885	0.0	0.0	0.0	-4.00325	-8.82	-0.28	-0.69
+sub-15/nirs/sub-15_task-motorimagery_nirs.snirf	15	40	b304ff4d4316	0.982323	0.359518	0.0	0.0	0.0	-3.52212	0.62	1.17	0.6
+sub-16/nirs/sub-16_task-motorimagery_nirs.snirf	16	40	b304ff4d4316	0.981328	0.317693	0.0	0.0	0.0	-3.30248	0.61	0.81	1.2
+sub-17/nirs/sub-17_task-motorimagery_nirs.snirf	17	40	b304ff4d4316	0.984273	0.21223	0.0	0.0	0.0	-3.28306	0.65	-0.09	1.25
+sub-18/nirs/sub-18_task-motorimagery_nirs.snirf	18	40	b304ff4d4316	0.897281	0.285781	0.0	0.0	0.0	-3.99813	-0.61	0.54	-0.68
+sub-19/nirs/sub-19_task-motorimagery_nirs.snirf	19	40	b304ff4d4316	0.981696	0.408777	0.0	0.0	0.0	-3.49792	0.61	1.59	0.67
+sub-21/nirs/sub-21_task-motorimagery_nirs.snirf	21	40	b304ff4d4316	0.983913	0.482894	0.0	0.0	0.0	-3.91069	0.65	2.23	-0.44

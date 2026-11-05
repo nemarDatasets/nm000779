@@ -1,0 +1,9 @@
+Paper: Open-access fNIRS dataset for motor imagery of lower-limb knee and ankle joint tasks
+DOI: https://doi.org/10.3389/frobt.2025.1695169
+Journal / year: Frontiers in Robotics and AI 2025
+File: 10.3389_frobt.2025.1695169.pdf (sha256 dd70341e0451d481c8a0a187d70941f85e671c517092f3f9152367250d0b6316, 1272620 bytes)
+Downloaded from: https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf (final URL https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf)
+Version: publishedVersion
+Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+Source of the licence statement: OpenAlex work https://openalex.org/W4417018190 location https://doi.org/10.3389/frobt.2025.1695169 field "license" = 'cc-by'; retrieved 2026-11-05T11:18:32Z.
+The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

@@ -1,0 +1,342 @@
+{
+ "id": "figshare_29983828",
+ "n_files": 12,
+ "checked": 12,
+ "files": [
+  {
+   "file": "sub-01/nirs/sub-01_task-motorimagery_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 1910,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.004594015
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-motorimagery_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1854,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.005959025
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-motorimagery_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1845,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0076530750000000005
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-motorimagery_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1881,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.014886705
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-motorimagery_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1871,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 14,
+   "annotations": 14,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.006016115
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-motorimagery_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 1849,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.006997990000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/nirs/sub-15_task-motorimagery_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1848,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01584998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-motorimagery_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1847,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.018178390000000003
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-motorimagery_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1866,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.027348995
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-motorimagery_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1853,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.005539385000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-motorimagery_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1866,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 15,
+   "annotations": 15,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0279289
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-21/nirs/sub-21_task-motorimagery_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-21_task-motorimagery.\n\nThe search strings were:\n/voyager/ceph/groups/sdp"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 1832,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00564923
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 480
+ },
+ "sfreqs": [
+  10.172526041666666,
+  10.172526041666668
+ ],
+ "annotations_total": 164,
+ "verdict": "LOAD_OK",
+ "seconds": 5.9
+}

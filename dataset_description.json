@@ -1,5 +1,5 @@
 {
-  "Name": "Left Knee fNIRS MI Dataset",
+  "Name": "fNIRS during motor imagery of the left knee (Khan et al. 2025)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",

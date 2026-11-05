@@ -1,0 +1,8 @@
+{
+ "exclude_regex": "_(?:TLPBW|THPBW|TDTS|ZNORM)[^/]*\\.snirf$",
+ "task": "motorimagery",
+ "subjects_expected": 12,
+ "subjects_evidence": "12 raw SNIRF acquisitions; each is matched to the release participant table sub<N>.csv by exact data equality of its processed copy (..._ZNORM_BLZA10.snirf == sub<N>.csv, max abs diff 0): participants 1, 3, 7, 9, 10, 11, 15, 16, 17, 18, 19, 21. Map kept privately by the depositor (source paths hold session dates).",
+ "not_converted_note": "The release also holds processed copies of every acquisition (filtered, z-normalised, 120 channels RAW/dOD/HbO/HbR; file suffix _..._ZNORM_BLZA10); only the raw acquisitions are converted. Subject labels are the release participant numbers (sub<N>.csv), matched by data. 12 of 22 participants have raw SNIRF recordings and are converted; participants 2, 4, 5, 6, 8, 12, 13, 14, 20, 22 exist only as processed header-less CSV tables (no time vector or events) and are not converted.",
+ "subject_map_file": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/figshare_29983828/private/subject_map_src.tsv"
+}
