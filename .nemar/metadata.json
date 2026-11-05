@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Gilani, Hammad": {
+      "orcid": "0000-0002-2036-9601"
+    },
+    "Khan, Haroon": {},
+    "Minhas, Hamza Shabbir": {
+      "orcid": "0000-0001-9528-8163"
+    },
+    "Naseer, Noman": {},
+    "Mirtaheri, Peyman": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.29983828.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/frobt.2025.1695169",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000779",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000779",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Left Knee fNIRS MI Dataset",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "13.56 MB (13 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb (knee) movements in healthy participants, using a NIRx NIRSport2 system at about 10.17 Hz with 760 and 850 nm wavelengths. This copy is a BIDS-NIRS (SNIRF) conversion of the raw recordings for 12 participants from a public figshare release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRSport2 system (NIRx Medical Technologies) at 10.1725 Hz using wavelengths of 760 and 850 nm during motor imagery tasks. Raw SNIRF files were converted to BIDS without filtering or resampling, and events were retained in events.tsv.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "lower limb"
+    },
+    {
+      "term": "knee"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "source_hash": "483a2411a6abf30dd59b151cfac6f9b685bf9682272c3e4f13ecd3fd4f934790"
+}
