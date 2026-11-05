@@ -1,0 +1,55 @@
+# Left Knee fNIRS MI Dataset
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+This dataset contains functional near-infrared spectroscopy (fNIRS) signals recorded during motor imagery (MI) tasks of lower limb movements. Data were collected from 22 healthy participants using the NIRSport2 system (NIRx Medical Technologies, Germany) at a sampling frequency of 10.1725 Hz. Each [...]
+
+## Source
+
+- Repository: figshare (figshare:29983828)
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.29983828.v1
+- URL: https://figshare.com/articles/dataset/Left_Knee_fNIRS_MI_Dataset/29983828
+- Creators (repository metadata): Gilani, Hammad; Khan, Haroon; Minhas, Hamza Shabbir; Naseer, Noman; Mirtaheri, Peyman
+- Publication year: 2025
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Associated paper: doi:10.3389/frobt.2025.1695169 (Open-access fNIRS dataset for motor imagery of lower-limb knee and ankle joint tasks) [paper link (confirmed, repo;title)]
+
+## Contents of this copy
+
+- Recordings converted: 12 of 12 selected (snirf files in the release); subjects: 12; total duration: 0.61 h.
+- fNIRS recording files found by the census, by format: {'snirf': 12, 'nirs': 12, 'nirx': 12}. Only the snirf files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 22, 'hdr': 12, 'wl1': 12, 'mat': 12, 'roh': 12, 'nirs': 12, 'wl2': 12, 'acc': 11, 'tri': 11}. They stay available from the source repository.
+- The release also holds processed copies of every acquisition (filtered, z-normalised, 120 channels RAW/dOD/HbO/HbR; file suffix _..._ZNORM_BLZA10); only the raw acquisitions are converted. Subject labels are the release participant numbers (sub<N>.csv), matched by data. 12 of 22 participants have raw SNIRF recordings and are converted; participants 2, 4, 5, 6, 8, 12, 13, 14, 20, 22 exist only as processed header-less CSV tables (no time vector or events) and are not converted.
+- Tasks (BIDS task labels): motorimagery.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 760; 850.
+- Signal type (census): Hb concentration (SNIRF processed: HbO HbR RAW dOD); processed (SNIRF 99999); raw CW intensity (Homer .nirs d); raw CW intensity (NIRx .wl1/.wl2); raw CW intensity (SNIRF dataType 1).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 480}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 12 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
+- Paper text on participants (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "The study included 21 healthy participants (12 males and 9 females) with a mean age of 24 ± 2.1 years, along with one male participant (subject 22) who had a ri"
+- Paper text on mean age (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "The study included 21 healthy participants (12 males and 9 females) with a mean age of 24 ± 2.1 years, along with one male participant (subject 22) who had a ri"
+- Paper text on sex split (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "The study included 21 healthy participants (12 males and 9 females) with a mean age of 24 ± 2.1 years, along with one male participant (subject 22) who had a ri"
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 12 of 12 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
+- Census position class: (a) MNI / template 3D.
+
+## Events
+
+- 164 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Condition labels found by the census (in the release files; not necessarily in events.tsv): 0; 1; 2.
+
