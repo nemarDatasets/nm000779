@@ -1,0 +1,325 @@
+{
+ "nm": "nm000779",
+ "written_utc": "2026-11-08T17:04:21Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000779",
+  "branch": "main",
+  "sha": "840fb4b4bb9eb6aa46c4db261b37bdab8c03b6ed",
+  "commit_date": "2026-11-05T20:18:02+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:51:42Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.3389/frobt.2025.1695169",
+  "title": "Open-access fNIRS dataset for motor imagery of lower-limb knee and ankle joint tasks",
+  "source_kind": "deposit sourcedata/paper copy (PDF)",
+  "source_url": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf",
+  "indexed_text": "text/nm000779__0.txt",
+  "kind": "paper",
+  "first_author": "Haroon Khan",
+  "year": 2025,
+  "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
+  "plain_text": "text/nm000779.txt",
+  "meta": "text/nm000779.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "data descriptor; data on figshare (six task folders, private share links); this release is the 'Left Knee fNIRS MI Dataset' record",
+    "deposit": "ReferencesAndLinks doi:10.6084/m9.figshare.29983828.v1 and doi:10.3389/frobt.2025.1695169",
+    "quote": "Data were collected from 22 healthy participants using the NIRSport2 system (NIRx Medical Technologies, Germany) at a sampling frequency of 10.1725 Hz.",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.29983828.v1 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.29983828.v1; record > description (Abstract), paragraph 4 of text/nm000779__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "22 participants (21 healthy + 1 with a lower-limb amputation)",
+    "deposit": "12 sub-* folders (raw recordings of 12 participants in this folder)",
+    "quote": "It comprises recordings from 22 participants, each performing six distinct motor imagery tasks.",
+    "location": "page 5",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 5, paragraph 18 of text/nm000779__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "motor imagery of ankle dorsiflexion/plantarflexion and knee flexion/extension; dataset split in six task folders",
+    "deposit": "TaskName motorimagery (left-knee folder)",
+    "quote": "In this study, MI tasks included dorsiflexion and plantarflexion of the ankle joint, as well as flexion and extension of the knee joint.",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 12 of text/nm000779__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "NIRx NIRSport2, 8 sources, 8 detectors, 20 channels, 760/850 nm, 10.1725 Hz",
+    "deposit": "NIRx NIRSport 2, 8 src, 8 det, 20 pairs, 760/850 nm, 10.1725 Hz",
+    "quote": "Eight sources and eight detectors were used to record fNIRS signals from the motor cortex, yielding twenty physiological channels.",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Khan H., ..., Mirtaheri P. (Frontiers in Robotics and AI 2025)",
+    "deposit": "Authors: Gilani; Khan; Minhas; Naseer; Mirtaheri"
+   },
+   {
+    "what": "dates",
+    "paper": "2025",
+    "deposit": "figshare record 2025"
+   }
+  ],
+  "note": "same data descriptor as nm000679 (right-knee folder); Table 1 of the paper lists per-participant demographics (not copied)"
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": {
+    "value": "NIRx Medizintechnik GmbH",
+    "file": "sub-01/nirs/sub-01_task-motorimagery_nirs.json (Manufacturer; 1 distinct value(s) over 12 sidecars)"
+   },
+   "paper": {
+    "value": "NIRx",
+    "quote": "Brain signals were recorded using the NIRSport2 system (NIRx Medical Technologies, Germany) using 760 nm and 850 nm wavelengths at a sampling rate of 10.1725 Hz.",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "NIRSport2",
+    "quote": "Brain signals were recorded using the NIRSport2 system (NIRx Medical Technologies, Germany) using 760 nm and 850 nm wavelengths at a sampling rate of 10.1725 Hz.",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": {
+    "value": [
+     760,
+     850
+    ],
+    "file": "sub-01/nirs/sub-01_task-motorimagery_channels.tsv (wavelength_nominal column)"
+   },
+   "paper": {
+    "value": [
+     760,
+     850
+    ],
+    "quote": "Brain signals were recorded using the NIRSport2 system (NIRx Medical Technologies, Germany) using 760 nm and 850 nm wavelengths at a sampling rate of 10.1725 Hz.",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": 10.1725,
+    "file": "sub-01/nirs/sub-01_task-motorimagery_nirs.json (SamplingFrequency; 1 distinct value(s) over 12 sidecars)"
+   },
+   "paper": {
+    "value": 10.1725,
+    "quote": "Brain signals were recorded using the NIRSport2 system (NIRx Medical Technologies, Germany) using 760 nm and 850 nm wavelengths at a sampling rate of 10.1725 Hz.",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_sources",
+   "deposit": {
+    "value": 8,
+    "file": "sub-01/nirs/sub-01_task-motorimagery_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 12 sidecars)"
+   },
+   "paper": {
+    "value": 8,
+    "quote": "Eight sources and eight detectors were used to record fNIRS signals from the motor cortex, yielding twenty physiological channels.",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_detectors",
+   "deposit": {
+    "value": 8,
+    "file": "sub-01/nirs/sub-01_task-motorimagery_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 12 sidecars)"
+   },
+   "paper": {
+    "value": 8,
+    "quote": "Eight sources and eight detectors were used to record fNIRS signals from the motor cortex, yielding twenty physiological channels.",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 20,
+    "file": "sub-01/nirs/sub-01_task-motorimagery_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 20,
+    "quote": "Eight sources and eight detectors were used to record fNIRS signals from the motor cortex, yielding twenty physiological channels.",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "motor cortex"
+    ],
+    "quote": "Eight sources and eight detectors were used to record fNIRS signals from the motor cortex, yielding twenty physiological channels.",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": 30,
+    "quote": "A fixed source-detector distance of 3 cm was maintained using optode holders",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.holder",
+   "deposit": null,
+   "paper": {
+    "value": "optode holders",
+    "quote": "A fixed source-detector distance of 3 cm was maintained using optode holders",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.system",
+   "deposit": {
+    "value": "Other (mm)",
+    "file": "sub-01/nirs/sub-01_coordsystem.json (NIRSCoordinateSystem / Units)"
+   },
+   "paper": {
+    "value": "10-20",
+    "quote": "Optode placement followed the internationally recognized EEG 10–20 system (Homan et al., 1987)",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 12,
+    "file": "sub-* folders (12); participants.tsv rows 12"
+   },
+   "paper": {
+    "value": 22,
+    "quote": "It comprises recordings from 22 participants, each performing six distinct motor imagery tasks. || The study included 21 healthy participants (12 males and 9 females) with a mean age of 24 ± 2.1 years",
+    "location": "page 5 ; page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 5, paragraph 18 of text/nm000779__0.txt] ; https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+   },
+   "verdict": "disagree",
+   "note": "21 healthy participants plus one participant with a lower-limb amputation; this left-knee folder holds raw recordings of 12"
+  },
+  {
+   "fact": "participants.age_mean",
+   "deposit": null,
+   "paper": {
+    "value": 24,
+    "quote": "The study included 21 healthy participants (12 males and 9 females) with a mean age of 24 ± 2.1 years",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "the 21 healthy participants"
+  },
+  {
+   "fact": "participants.age_sd",
+   "deposit": null,
+   "paper": {
+    "value": 2.1,
+    "quote": "The study included 21 healthy participants (12 males and 9 females) with a mean age of 24 ± 2.1 years",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": null,
+   "paper": {
+    "value": "years",
+    "quote": "The study included 21 healthy participants (12 males and 9 females) with a mean age of 24 ± 2.1 years",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "The study included 21 healthy participants (12 males and 9 females) with a mean age of 24 ± 2.1 years",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "healthy adults, plus one participant with a lower-limb amputation"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Ethical Committee at Air University",
+   "quote": "Ethical approval for the study was granted by the Ethical Committee at Air University",
+   "location": "page 3",
+   "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+  },
+  "protocol_number": null,
+  "consent": {
+   "value": "written informed consent from all participants",
+   "quote": "All participants provided written informed consent after receiving a full explanation of the procedure",
+   "location": "page 3",
+   "source": "https://public-pages-files-2025.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1695169/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/frobt.2025.1695169; page 3, paragraph 11 of text/nm000779__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "fNIRS during motor imagery of the left knee (Khan et al. 2025)",
+  "parsed": {
+   "surname": "Khan",
+   "year": 2025
+  },
+  "document_first_author": "Haroon Khan",
+  "document_year": 2025,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "descriptive",
+   "why": "custom/relative placement: short description from the facts-lane placement facts"
+  },
+  "cap_rule": "no cap manufacturer/model named"
+ }
+}

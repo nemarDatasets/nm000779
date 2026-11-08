@@ -60,3 +60,19 @@ This dataset contains functional near-infrared spectroscopy (fNIRS) signals reco
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
 - sourcedata/paper/10.3389_frobt.2025.1695169.pdf: open-access PDF of the paper (CC-BY).
+
+## Paper and verification
+
+- Paper: Haroon Khan (first author) (2025). Open-access fNIRS dataset for motor imagery of lower-limb knee and ankle joint tasks. Frontiers in Robotics and AI. https://doi.org/10.3389/frobt.2025.1695169
+- Association with this dataset: confirmed (data statement: data descriptor; data on figshare (six task folders, private share links); this release is the 'Left Knee fNIRS MI Dataset' record / deposit Ref [...]; N: 22 participants (21 healthy + 1 with a lower-limb amputation) / deposit 12 sub-* folders (raw recordings of 12 participants in this folder); task: motor imagery of ankle dorsiflexion/plantarflexion and knee flexion/extension; dataset split in six task folders / deposit TaskName motorimagery (left-kne [...]; device: NIRx NIRSport2, 8 sources, 8 detectors, 20 channels, 760/850 nm, 10.1725 Hz / deposit NIRx NIRSport 2, 8 src, 8 det, 20 pairs, 760/850 nm, 10.1725 Hz; authors: Khan H., ..., Mirtaheri P. (Frontiers in Robotics and AI 2025) / deposit Authors: Gilani; Khan; Minhas; Naseer; Mirtaheri).
+- Checked against this deposit at commit 840fb4b4bb9e (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Copy in this deposit: sourcedata/paper/10.3389_frobt.2025.1695169.pdf, sourcedata/paper/10.3389_frobt.2025.1695169.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
+- Agrees (6): device.make (NIRx); device.wavelengths_nm (760, 850); device.sampling_rate_hz (10.1725); placement.n_sources (8); placement.n_detectors (8); placement.n_channels (20).
+- Filled in from the paper (3): ManufacturersModelName = NIRSport2 in *_nirs.json (12 files) (doi:10.3389/frobt.2025.1695169, page 3, paragraph 11); NIRSPlacementScheme = montage according to the 10-20 system, over motor cortex (see README) in *_nirs.json (12 files) (doi:10.3389/frobt.2025.1695169, page 3, paragraph 11; rule: descriptive); EthicsApprovals = Ethical approval for the study was granted by the Ethical Committee at Air University in dataset_description.json (doi:10.3389/frobt.2025.1695169, page 3, paragraph 11).
+- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (7): placement.regions (motor cortex); placement.sd_distance_mm (30); placement.holder (optode holders); participants.age_mean (24); participants.age_sd (2.1); participants.age_unit (years); participants.population (adults).
+- Disagrees (1): participants.n: deposit 12, paper 22. The data were kept; see Known issues.
+- Ethics (paper): "Ethical approval for the study was granted by the Ethical Committee at Air University" (doi:10.3389/frobt.2025.1695169, page 3, paragraph 11); consent: "All participants provided written informed consent after receiving a full explanation of the procedure".
+
+## Known issues
+
+- Paper/report check, participants.n: the paper states 22 (doi:10.3389/frobt.2025.1695169, page 5 ; page 3, paragraph 18); the deposited data show 12 (match note: 21 healthy participants plus one participant with a lower-limb amputation; this left-knee folder holds raw recordings of 12). The data were kept as released (raw data are the reference).
