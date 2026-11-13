@@ -2,7 +2,7 @@
 
 - Paper: Haroon Khan (first author) (2025). Open-access fNIRS dataset for motor imagery of lower-limb knee and ankle joint tasks. Frontiers in Robotics and AI. https://doi.org/10.3389/frobt.2025.1695169
 - Association: confirmed (data statement: data descriptor; data on figshare (six task folders, private share links); this release is the 'Left Knee fNIRS MI Dataset' record / deposit Ref [...]; N: 22 participants (21 healthy + 1 with a lower-limb amputation) / deposit 12 sub-* folders (raw recordings of 12 participants in this folder); task: motor imagery of ankle dorsiflexion/plantarflexion and knee flexion/extension; dataset split in six task folders / deposit TaskName motorimagery (left-kne [...]; device: NIRx NIRSport2, 8 sources, 8 detectors, 20 channels, 760/850 nm, 10.1725 Hz / deposit NIRx NIRSport 2, 8 src, 8 det, 20 pairs, 760/850 nm, 10.1725 Hz; authors: Khan H., ..., Mirtaheri P. (Frontiers in Robotics and AI 2025) / deposit Authors: Gilani; Khan; Minhas; Naseer; Mirtaheri).
-- Match made by the facts lane against commit 840fb4b4bb9eb6aa46c4db261b37bdab8c03b6ed; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 840fb4b4bb9e of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
