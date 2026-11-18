@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion during motor imagery of flexion and extension of the left knee in adults (Khan et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of left knee flexion and extension in healthy adults. Data were recorded with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels, 760/850 nm, 10.1725 Hz) over the motor cortex. This BIDS-NIRS (SNIRF) copy includes raw recordings from 12 participants, and is part of a larger open-access lower-limb motor imagery fNIRS collection.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system using 8 sources and 8 detectors forming 20 channels at 760 and 850 nm, sampled at 10.1725 Hz. The montage followed the 10-20 system over the motor cortex. Participants performed motor imagery of left knee flexion and extension, and ethical approval was granted by the Ethical Committee at Air University.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of flexion and extension of the left knee in healthy adults. Data were recorded with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels, 760/850 nm, 10.1725 Hz) over the motor cortex. This BIDS-NIRS copy contains raw SNIRF recordings from 12 participants of a larger lower-limb motor imagery release.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 (8 sources, 8 detectors, 20 channels, wavelengths 760 and 850 nm, sampling rate 10.1725 Hz). The montage followed the 10-20 system over the motor cortex. Participants performed motor imagery of left knee flexion and extension. Raw SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,9 +34,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+      "term": "motor cortex"
     }
   ],
   "related_identifiers": [
@@ -88,5 +86,5 @@
     ".wl2",
     ".zip"
   ],
-  "source_hash": "b787c19f9834eae51c9c5086d197e7a9eeea4fb180254a375af478fc7da6dfd4"
+  "source_hash": "efc594fbc2c0e64413cd79cd15b8ec2a2e5ede102e10b38ce8d1f5b0eef14a70"
 }
