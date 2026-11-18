@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion during motor imagery of flexion and extension of the left knee in adults (Khan et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of flexion and extension of the left knee in healthy adults. Data were recorded with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels, 760/850 nm, 10.1725 Hz) over the motor cortex. This BIDS-NIRS copy contains raw SNIRF recordings from 12 participants of a larger lower-limb motor imagery release.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 (8 sources, 8 detectors, 20 channels, wavelengths 760 and 850 nm, sampling rate 10.1725 Hz). The montage followed the 10-20 system over the motor cortex. Participants performed motor imagery of left knee flexion and extension. Raw SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of left knee flexion and extension in healthy adults. Data were recorded with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels, 760/850 nm, 10.1725 Hz) over the motor cortex. This BIDS-NIRS copy contains the raw SNIRF recordings of 12 participants from a larger lower-limb motor imagery data release.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors (20 channels) at 760 and 850 nm. The montage followed the 10-20 system over the motor cortex. Participants performed motor imagery of left knee flexion and extension. The raw SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,7 +34,9 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "motor cortex"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -86,5 +88,5 @@
     ".wl2",
     ".zip"
   ],
-  "source_hash": "efc594fbc2c0e64413cd79cd15b8ec2a2e5ede102e10b38ce8d1f5b0eef14a70"
+  "source_hash": "604eb5b10d3863757af39fcd93404b31961da40b7b410d76dd0b84838ef4266d"
 }
