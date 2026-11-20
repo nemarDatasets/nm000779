@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS with motion during motor imagery of flexion and extension of the left knee in adults (Khan et al. 2025)",
+  "Name": "Left Knee fNIRS MI Dataset",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
