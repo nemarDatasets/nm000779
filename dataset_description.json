@@ -25,7 +25,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.6084/m9.figshare.29983828.v1",
+      "DOI": "10.6084/m9.figshare.29983828.v1",
       "URL": "https://figshare.com/articles/dataset/Left_Knee_fNIRS_MI_Dataset/29983828"
     }
   ],
@@ -33,5 +33,5 @@
   "EthicsApprovals": [
     "Ethical approval for the study was granted by the Ethical Committee at Air University"
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.14"
 }
