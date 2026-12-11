@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left Knee fNIRS MI Dataset",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb movements in healthy participants. Data were collected with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels, 760/850 nm) at 10.1725 Hz. This BIDS-NIRS (SNIRF) copy contains the raw acquisitions of 12 participants from the left-knee task of an open-access lower-limb motor imagery release.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels, wavelengths 760 and 850 nm) at a sampling rate of 10.1725 Hz while participants performed motor imagery of lower-limb knee and ankle joint movements. Raw SNIRF recordings were converted to BIDS without filtering, resampling or rescaling.",
+  "description": "Continuous-wave fNIRS recordings from 12 participants performing left-knee motor imagery, converted to BIDS-NIRS (SNIRF) format. The data are a subset of a 22-participant multi-joint lower-limb cohort (21 healthy adults and 1 participant with a right above-knee amputation). They were acquired to support open-access research on motor imagery of lower-limb knee and ankle joint tasks.",
+  "methods_description": "Data were acquired on a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors. This gives 20 source-detector pairs at 760 and 850 nm, or 40 channels per recording. Participants performed a left-knee motor imagery task. Measurement dates were coarsened to January 1 of the recording year.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,10 +25,10 @@
       "term": "motor imagery"
     },
     {
-      "term": "lower limb"
+      "term": "knee"
     },
     {
-      "term": "knee"
+      "term": "lower limb"
     },
     {
       "term": "brain-computer interface"
@@ -70,22 +70,15 @@
     "175 MB (170 files)"
   ],
   "formats": [
-    ".csv",
-    ".hdr",
+    ".html",
     ".json",
-    ".mat",
     ".md",
-    ".nirs",
     ".py",
     ".sh",
     ".snirf",
-    ".tri",
     ".tsv",
     ".txt",
-    ".wl1",
-    ".wl2",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "ee3902a23c9f29d156affe6b61f9b8d148b989edb74dd70ba6ff2a326458d8a5"
+  "source_hash": "2a4a5a6d0a04a4150930e1b4f00cab6fd2bc5dfffd5ceacbb69837f31dddfc32"
 }
