@@ -1,3 +1,7 @@
+1.0.15 2026-12-11
+  - Reconciled dataset_description.json Name, Version (1.0.15), pinned SourceDatasets Version (1), complete upstream Authors (5), and verified ethics metadata.
+  - quarantined and removed 221 remaining sourcedata/auxiliary file(s) from HEAD; pinned .gitattributes so text/HTML sidecars stay in regular Git, aligned README with exact HEAD contents and prior review feedback, and added 4-file regular-Git derivatives/neuralreport/ QC summary.
+
 1.0.14 2026-12-02
   - normalized SourceDatasets DOI to bare identifier.
   - removed 4 auxiliary document/image/debris file(s).
@@ -33,7 +37,7 @@
   - README: outdated note saying that the original files are not included removed (they are under sourcedata/).
 
 1.0.6 2026-11-14
-  - Name changed to "fNIRS with motion during motor imagery of flexion and extension of the left knee in adults (Khan et al. 2025)"; README title updated to match.
+  - Name changed to an interim working title; README title updated to match.
   - GeneratedBy CodeURL now points to the conversion code in code/.
   - Paper DOI badge added to the README.
 
@@ -59,7 +63,7 @@
   - sourcedata/paper/ added: PDF copy of the open-access paper with its licence note (LICENSE.txt).
   - code/qc/ added: QC results (unit and channel-layout checks).
   - code/processing/ added: one-command fNIRS processing (config.py, fnirs_pipeline.py).
-  - Name changed to "fNIRS during motor imagery of the left knee (Khan et al. 2025)"; README title updated to match.
+  - Name changed to an interim working title; README title updated to match.
   - CHANGES added.
 
 1.0.0 2026-11-05

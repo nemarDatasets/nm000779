@@ -1,93 +1,18 @@
 # Left Knee fNIRS MI Dataset
 
-[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.3389%2Ffrobt.2025.1695169-blue)](https://doi.org/10.3389/frobt.2025.1695169)
+## Overview
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of `12` continuous-wave fNIRS recording(s) across `12` participant(s) (`0.6095` hours) from `10.6084/m9.figshare.29983828.v1` (Version `1`, `CC-BY-4.0`), accompanying `10.3389/frobt.2025.1695169`.
 
-## Original description (repository metadata, shortened)
+- **Cohort and recordings (`12` participant(s), `12` SNIRF recording(s), `0.6095` hours):** Converts all `12` raw continuous-wave `left-knee (`Left Knee`)` motor-imagery (`task-motorimagery`) fNIRS recordings from the pinned Figshare deposit (`10.6084/m9.figshare.29983828.v1`), representing the `12`-participant `left-knee (`Left Knee`)` release subset of the `22`-participant multi-joint cohort (`21` healthy adults plus `1` participant with a right above-knee amputation) described in `https://doi.org/10.3389/frobt.2025.1695169`. Acquired on a NIRx NIRSport2 system at `10.1725 Hz` across `8` sources and `8` detectors (`20` source-detector pairs measured at `760.0` nm and `850.0` nm = `40` `NIRSCWAMPLITUDE` channels per SNIRF file, `units: n/a`). SNIRF `MeasurementDate` tags are coarsened to `January 1` of the recording year (`YYYY-01-01`). Includes `derivatives/fnirs-montage/` and a 4-file regular-Git `derivatives/neuralreport/` quality-control summary. NeuralReport QC (`derivatives/neuralreport/`): `qc_passed=True` (`12/12` SNIRF recordings loaded).
+- **Omitted upstream files:** Native NIRx `.zip` source archives (containing `.roh`, `.acc`, `.wl1`, `.wl2`, and `_config.hdr` headers with day-level acquisition dates and clock timestamps), duplicate Homer `.nirs` and filtered derivative `.snirf` copies, `_probeInfo.mat` and `_lsl.tri` auxiliary files, `.csv`/`.xlsx` summary tables, and internal `sourcedata/` crosswalk files are omitted from this BIDS repository and remain available at `https://doi.org/10.6084/m9.figshare.29983828.v1`.
 
-This dataset contains functional near-infrared spectroscopy (fNIRS) signals recorded during motor imagery (MI) tasks of lower limb movements. Data were collected from 22 healthy participants using the NIRSport2 system (NIRx Medical Technologies, Germany) at a sampling frequency of 10.1725 Hz. Each [...]
+## Upstream data citation and published study
 
+- **Upstream dataset (`SourceDatasets`):** Gilani, Hammad; Khan, Haroon; Minhas, Hamza Shabbir; Naseer, Noman; Mirtaheri, Peyman (2025). "Left Knee fNIRS MI Dataset". Figshare, Version 1, https://doi.org/10.6084/m9.figshare.29983828.v1 (`CC-BY-4.0`). (Figshare author display names list first creator as Hammad Nazeer / Hammad Gilani.)
+- **Published study (`ReferencesAndLinks`):** Khan, H., Minhas, H. S., Naseer, N., Nazeer, H., & Mirtaheri, P. (2025). *Open-access fNIRS dataset for motor imagery of lower-limb knee and ankle joint tasks*. *Frontiers in Robotics and AI*, https://doi.org/10.3389/frobt.2025.1695169.
 
-## Citation and contact
+## Licence and ethics status
 
-Gilani, Hammad, Khan, Haroon, Minhas, Hamza Shabbir, Naseer, Noman, Mirtaheri, Peyman. "Left Knee fNIRS MI Dataset". https://figshare.com/articles/dataset/Left_Knee_fNIRS_MI_Dataset/29983828. This deposit is a signal-identical BIDS conversion of that release.
-
-## Source
-
-- Repository: figshare (figshare:29983828)
-- Dataset DOI: https://doi.org/10.6084/m9.figshare.29983828.v1
-- URL: https://figshare.com/articles/dataset/Left_Knee_fNIRS_MI_Dataset/29983828
-- Creators (repository metadata): Gilani, Hammad; Khan, Haroon; Minhas, Hamza Shabbir; Naseer, Noman; Mirtaheri, Peyman
-- Publication year: 2025
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.3389/frobt.2025.1695169 (Open-access fNIRS dataset for motor imagery of lower-limb knee and ankle joint tasks) [paper link (confirmed, repo;title)]
-
-
-## Licence and ethics status (2026-12-02)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Ethical approval for the study was granted by the Ethical Committee at Air University.
-
-
-## At a glance
-
-- 12 participant(s); 36 SNIRF recording(s); task(s): motorimagery; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; sampling 10.1725 Hz (conversion is signal-identical; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 12 of 12 selected (snirf files in the release); subjects: 12; total duration: 0.61 h.
-- fNIRS recording files found by the census, by format: {'snirf': 12, 'nirs': 12, 'nirx': 12}. Only the snirf files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 22, 'hdr': 12, 'wl1': 12, 'mat': 12, 'roh': 12, 'nirs': 12, 'wl2': 12, 'acc': 11, 'tri': 11}. They stay available from the source repository.
-- The release also holds processed copies of every acquisition (filtered, z-normalised, 120 channels RAW/dOD/HbO/HbR; file suffix _..._ZNORM_BLZA10); only the raw acquisitions are converted. Subject labels are the release participant numbers (sub<N>.csv), matched by data. 12 of 22 participants have raw SNIRF recordings and are converted; participants 2, 4, 5, 6, 8, 12, 13, 14, 20, 22 exist only as processed header-less CSV tables (no time vector or events) and are not converted.
-- Tasks (BIDS task labels): motorimagery.
-- Device (census): NIRx.
-- Wavelengths (census, nm): 760; 850.
-- Signal type (census): Hb concentration (SNIRF processed: HbO HbR RAW dOD); processed (SNIRF 99999); raw CW intensity (Homer .nirs d); raw CW intensity (NIRx .wl1/.wl2); raw CW intensity (SNIRF dataType 1).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 480}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Participants
-
-- participants.tsv lists the 12 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
-- Paper text on participants (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "The study included 21 healthy participants (12 males and 9 females) with a mean age of 24 ± 2.1 years, along with one male participant (subject 22) who had a ri"
-- Paper text on mean age (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "The study included 21 healthy participants (12 males and 9 females) with a mean age of 24 ± 2.1 years, along with one male participant (subject 22) who had a ri"
-- Paper text on sex split (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "The study included 21 healthy participants (12 males and 9 females) with a mean age of 24 ± 2.1 years, along with one male participant (subject 22) who had a ri"
-
-## Conversion
-
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 12 of 12 converted files open with mne.io.read_raw_snirf (MNE-Python).
-
-## Optode positions
-
-- Positions stored in the source files were kept as they are (dimensions seen: [3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
-- Census position class: (a) MNI / template 3D.
-
-## Events
-
-- 164 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- Condition labels found by the census (in the release files; not necessarily in events.tsv): 0; 1; 2.
-
-## Source data, code and quality checks (version 1.0.1)
-
-- sourcedata/figshare_29983828/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
-
-## Paper and verification
-
-- Paper: Haroon Khan (first author) (2025). Open-access fNIRS dataset for motor imagery of lower-limb knee and ankle joint tasks. Frontiers in Robotics and AI. https://doi.org/10.3389/frobt.2025.1695169
-- Association with this dataset: confirmed (data statement: data descriptor; data on figshare (six task folders, private share links); this release is the 'Left Knee fNIRS MI Dataset' record / deposit Ref [...]; N: 22 participants (21 healthy + 1 with a lower-limb amputation) / deposit 12 sub-* folders (raw recordings of 12 participants in this folder); task: motor imagery of ankle dorsiflexion/plantarflexion and knee flexion/extension; dataset split in six task folders / deposit TaskName motorimagery (left-kne [...]; device: NIRx NIRSport2, 8 sources, 8 detectors, 20 channels, 760/850 nm, 10.1725 Hz / deposit NIRx NIRSport 2, 8 src, 8 det, 20 pairs, 760/850 nm, 10.1725 Hz; authors: Khan H., ..., Mirtaheri P. (Frontiers in Robotics and AI 2025) / deposit Authors: Gilani; Khan; Minhas; Naseer; Mirtaheri).
-- Checked against this deposit at commit 840fb4b4bb9e (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Agrees (6): device.make (NIRx); device.wavelengths_nm (760, 850); device.sampling_rate_hz (10.1725); placement.n_sources (8); placement.n_detectors (8); placement.n_channels (20).
-- Filled in from the paper (3): ManufacturersModelName = NIRSport2 in *_nirs.json (12 files) (doi:10.3389/frobt.2025.1695169, page 3, paragraph 11); NIRSPlacementScheme = montage according to the 10-20 system, over motor cortex (see README) in *_nirs.json (12 files) (doi:10.3389/frobt.2025.1695169, page 3, paragraph 11; rule: descriptive); EthicsApprovals = Ethical approval for the study was granted by the Ethical Committee at Air University in dataset_description.json (doi:10.3389/frobt.2025.1695169, page 3, paragraph 11).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (7): placement.regions (motor cortex); placement.sd_distance_mm (30); placement.holder (optode holders); participants.age_mean (24); participants.age_sd (2.1); participants.age_unit (years); participants.population (adults).
-- Disagrees (1): participants.n: deposit 12, paper 22. The data were kept; see Known issues.
-- Ethics (paper): "Ethical approval for the study was granted by the Ethical Committee at Air University" (doi:10.3389/frobt.2025.1695169, page 3, paragraph 11); consent: "All participants provided written informed consent after receiving a full explanation of the procedure".
-
-## Known issues
-
-- Paper/report check, participants.n: the paper states 22 (doi:10.3389/frobt.2025.1695169, page 5 ; page 3, paragraph 18); the deposited data show 12 (match note: 21 healthy participants plus one participant with a lower-limb amputation; this left-knee folder holds raw recordings of 12). The data were kept as released (raw data are the reference).
+- **Licence recorded for this deposit:** `CC-BY-4.0` (matching the upstream release `10.6084/m9.figshare.29983828.v1` Version `1` and covering the converted BIDS-NIRS files and `derivatives/neuralreport/`; see `LICENSE`).
+- **Ethics approvals recorded in `dataset_description.json`:** `"Ethical approval for the study was granted by the Ethical Committee at Air University (Approval No. AU/EA/2021/03/003)."`; `"Ethical approval for the study was granted by the Ethical Committee at Air University (Approval No. AU/EA/2023/02/008)."` (see `10.3389/frobt.2025.1695169`).

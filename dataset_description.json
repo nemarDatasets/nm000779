@@ -12,7 +12,7 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.6084/m9.figshare.29983828.v1",
-    "https://figshare.com/articles/dataset/Left_Knee_fNIRS_MI_Dataset/29983828",
+    "https://figshare.com/articles/dataset/29983828",
     "https://doi.org/10.3389/frobt.2025.1695169"
   ],
   "GeneratedBy": [
@@ -26,12 +26,14 @@
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.29983828.v1",
-      "URL": "https://figshare.com/articles/dataset/Left_Knee_fNIRS_MI_Dataset/29983828"
+      "URL": "https://doi.org/10.6084/m9.figshare.29983828.v1",
+      "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/frobt.2025.1695169).",
+  "HowToAcknowledge": "Please cite the original upstream dataset (\"Left Knee fNIRS MI Dataset\", https://doi.org/10.6084/m9.figshare.29983828.v1, Version 1) and the associated publication (https://doi.org/10.3389/frobt.2025.1695169).",
   "EthicsApprovals": [
-    "Ethical approval for the study was granted by the Ethical Committee at Air University"
+    "Ethical approval for the study was granted by the Ethical Committee at Air University (Approval No. AU/EA/2021/03/003).",
+    "Ethical approval for the study was granted by the Ethical Committee at Air University (Approval No. AU/EA/2023/02/008)."
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.15"
 }
