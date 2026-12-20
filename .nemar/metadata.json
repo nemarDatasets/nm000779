@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left Knee fNIRS MI Dataset",
-  "description": "Continuous-wave fNIRS recordings from 12 participants performing left-knee motor imagery, converted to BIDS-NIRS (SNIRF) format. The data are a subset of a 22-participant multi-joint lower-limb cohort (21 healthy adults and 1 participant with a right above-knee amputation). They were acquired to support open-access research on motor imagery of lower-limb knee and ankle joint tasks.",
-  "methods_description": "Data were acquired on a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors. This gives 20 source-detector pairs at 760 and 850 nm, or 40 channels per recording. Participants performed a left-knee motor imagery task. Measurement dates were coarsened to January 1 of the recording year.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of left-knee motor imagery recorded from 12 participants with a NIRx NIRSport2 continuous-wave system. It is the left-knee subset of a 22-participant multi-joint lower-limb cohort, which included 21 healthy adults and one participant with a right above-knee amputation. The data are provided in BIDS-NIRS format (SNIRF) with a montage derivative and an automated quality-control summary.",
+  "methods_description": "Continuous-wave fNIRS was recorded on a NIRx NIRSport2 system at 10.1725 Hz with 8 sources and 8 detectors. This gives 20 source-detector pairs at 760 and 850 nm, or 40 channels per recording. Participants performed a left-knee motor imagery task.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,7 +25,7 @@
       "term": "motor imagery"
     },
     {
-      "term": "knee"
+      "term": "left knee"
     },
     {
       "term": "lower limb"
@@ -34,9 +34,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -80,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2a4a5a6d0a04a4150930e1b4f00cab6fd2bc5dfffd5ceacbb69837f31dddfc32"
+  "source_hash": "cdaf19a5b0036fd17fefb3940c6d0db6b6afc05997e58525015463ca1e92b520"
 }
