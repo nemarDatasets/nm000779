@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left Knee fNIRS MI Dataset",
-  "description": "Continuous-wave fNIRS recordings from 22 participants (21 healthy adults and one with a right above-knee amputation) performing left-knee motor imagery. Data were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm) while participants imagined knee flexion and extension following on-screen cues. This BIDS-NIRS conversion includes SNIRF recordings, event files, a montage derivative, and a quality-control report.",
-  "methods_description": "Recordings were acquired on a NIRx NIRSport2 at 10.1725 Hz with 8 sources and 8 detectors (20 source-detector pairs, 40 channels at 760 and 850 nm). The paradigm comprised a 45 s initial rest, three trials of 5 s motor imagery each followed by 10 s rest, and a 45 s final rest.",
+  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 22 participants (21 healthy adults and one with a right above-knee amputation) performing left-knee motor imagery. Data were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm). Participants imagined knee flexion and extension following on-screen cues. The release includes quality-control and fsaverage-coregistered montage derivatives.",
+  "methods_description": "Recorded on a NIRx NIRSport2 at 10.1725 Hz with 8 sources and 8 detectors (20 source-detector pairs, 40 channels at 760 and 850 nm). The paradigm consisted of a 45 s initial rest, three trials of 5 s motor imagery each followed by 10 s rest, and a 45 s final rest. Acquisition dates were anonymized in the SNIRF files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,9 +34,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "amputation"
     }
   ],
   "related_identifiers": [
@@ -67,7 +65,7 @@
     "nirs"
   ],
   "sizes": [
-    "201 MB (204 files)"
+    "202 MB (206 files)"
   ],
   "formats": [
     ".html",
@@ -80,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a9b9855666a91c1d8c03659cb2432f134703d226bbdf76145cf5515150b83b02"
+  "source_hash": "8a1c324ed83f291f9787024862db2c4e3901d5fc1ca3e54690eec059ea81a2ff"
 }
