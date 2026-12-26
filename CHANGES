@@ -1,6 +1,11 @@
 1.0.23	2026-12-26
 	- README: corrected the scope. The dataset holds 12 of the 22 recordings in the Figshare deposit, not all of them, and the reason is now given. Added the task timing from the paper, noted that sub-21 has no events file, and corrected the wording on omitted files and replaced dates. No recording changed.
 
+1.0.23	2026-12-26
+	- Rebuilt full 22/22 raw recording release (sub-p001..sub-p022) from Figshare 29983828, recovering the 10 recordings previously overwritten under 12 names.
+	- Rewrote all 22 SNIRF files anew in HDF5 write mode with MeasurementDate set to placeholder 1985-01-01 and MeasurementTime set to 00:00:00 (zero residual raw date bytes anywhere in the files).
+	- Regenerated events.tsv from SNIRF stim groups (14-15 events for sub-p001..sub-p020; sub-p021 and sub-p022 have no stim events) and updated participants.tsv, README, and derivatives/neuralreport.
+
 1.0.22	2026-12-26
 	- Replaced HDF5 nirs/metaDataTags/MeasurementDate with placeholder 1985-01-01 and MeasurementTime with placeholder 00:00:00 in all 12 SNIRF recordings without altering signal data, reconciled README overview wording with the Privacy section.
 

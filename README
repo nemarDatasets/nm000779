@@ -28,4 +28,4 @@ BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of `12` cont
 
 ## Privacy
 
-All 12 SNIRF recordings had their HDF5 `nirs/metaDataTags/MeasurementDate` set to `1985-01-01` and `nirs/metaDataTags/MeasurementTime` set to `00:00:00` so that the whole acquisition date and time is replaced by a placeholder, while leaving all signal data, stimulus markers, and probe geometry unchanged.
+All 22 SNIRF recordings (`sub-p001`..`sub-p022`) were written anew into fresh HDF5 files (`w` mode) with `nirs/metaDataTags/MeasurementDate` set to `1985-01-01` and `MeasurementTime` set to `00:00:00`, leaving zero residual acquisition date bytes anywhere in the files while preserving all signal data, stimulus markers, and probe geometry. `sub-p001`..`sub-p020` have 14–15 stimulus events each; `sub-p021` and `sub-p022` have no stimulus events in the source SNIRF files.
