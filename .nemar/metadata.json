@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left Knee fNIRS MI Dataset",
-  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings of left-knee motor imagery. It contains 12 recordings from 12 participants, a partial subset of the 22-participant upstream Figshare deposit. Data were acquired with a NIRx NIRSport2 system at 760 and 850 nm. Participants imagined knee flexion and extension in response to on-screen cues. The dataset includes quality-control and montage derivatives.",
-  "methods_description": "Recordings used a NIRx NIRSport2 continuous-wave system at 10.1725 Hz with 8 sources and 8 detectors, giving 20 source-detector pairs at 760 and 850 nm (40 channels). The paradigm had a 45 s initial rest, three trials of 5 s motor imagery each followed by 10 s rest, and a 45 s final rest.",
+  "description": "Continuous-wave fNIRS recordings of left-knee motor imagery acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm). This BIDS-NIRS conversion contains 12 of the 22 participant recordings from the upstream Figshare deposit. Participants imagined knee flexion and extension following on-screen cues, in a block design with initial rest, three imagery trials and final rest. Derivative quality-control and montage outputs are included.",
+  "methods_description": "Data were acquired on a NIRx NIRSport2 at about 10.17 Hz with 8 sources and 8 detectors (20 source-detector pairs, 40 channels at 760 and 850 nm). The task comprised a 45 s initial rest, three trials of 5 s motor imagery each followed by 10 s rest, and a 45 s final rest. Recordings were converted to SNIRF/BIDS-NIRS with acquisition date and time metadata anonymized.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,15 +28,13 @@
       "term": "knee"
     },
     {
-      "term": "brain-computer interface"
-    },
-    {
       "term": "lower limb"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -67,7 +65,7 @@
     "nirs"
   ],
   "sizes": [
-    "188 MB (182 files)"
+    "201 MB (204 files)"
   ],
   "formats": [
     ".html",
@@ -80,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3d7c76b5bf9d34079313c0f42eb8106ec5ffed461889176da138b54e1c2cb0ad"
+  "source_hash": "3e664ea304610fd5365ea002bfc626b708f2686071c0c49c32078498a02d1abd"
 }
