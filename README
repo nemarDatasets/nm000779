@@ -24,3 +24,7 @@ BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of `12` cont
 - `derivatives/neuralreport/`: automated quality-control derivative (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
 - `derivatives/fnirs-montage/`: fsaverage-coregistered optode and channel geometry derivative (`README.md`, `dataset_description.json`, `montages.tsv`, `montage_recordings.tsv`, `montages/`, `sub-*/nirs/`).
 - `code/`: BIDS conversion and curation scripts.
+
+## Privacy
+
+All 12 SNIRF recordings had their HDF5 `nirs/metaDataTags/MeasurementDate` set to `1985-01-01` and `nirs/metaDataTags/MeasurementTime` set to `00:00:00` to remove acquisition dates and times finer than year while leaving all signal data, stimulus markers, and probe geometry unchanged.
