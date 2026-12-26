@@ -1,3 +1,6 @@
+1.0.24	2026-12-26
+	- Updated README Overview, Task, and Directory layout sections to match the live 22/22 sub-p001..sub-p022 release (replacing stale 12-recording partial-conversion text).
+
 1.0.23	2026-12-26
 	- Rebuilt full 22/22 raw recording release (sub-p001..sub-p022) from Figshare 29983828, recovering the 10 recordings previously overwritten under 12 names.
 	- Rewrote all 22 SNIRF files anew in HDF5 write mode with MeasurementDate set to placeholder 1985-01-01 and MeasurementTime set to 00:00:00 (zero residual raw date bytes anywhere in the files).
