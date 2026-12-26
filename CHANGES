@@ -1,3 +1,7 @@
+1.0.25	2026-12-26
+	- Rewrote sub-p015 and sub-p016 SNIRF files anew in HDF5 write mode to ensure zero residual recording date or time bytes.
+	- Clarified in README that derivatives/fnirs-montage/ currently covers 12 of the 22 participants from the initial release.
+
 1.0.24	2026-12-26
 	- Updated README Overview, Task, and Directory layout sections to match the live 22/22 sub-p001..sub-p022 release (replacing stale 12-recording partial-conversion text).
 
