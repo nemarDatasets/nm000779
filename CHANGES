@@ -1,3 +1,7 @@
+1.0.24	2026-12-26
+	- Rebuilt all 22 SNIRF files (including p015 and p016) from scratch into new HDF5 files via value-by-value dataset/attribute creation and verified zero residual raw-byte dates or times.
+	- Documented in README that derivatives/fnirs-montage/ covers 12 of 22 participants from the earlier 12-subject release.
+
 1.0.25	2026-12-26
 	- Rewrote sub-p015 and sub-p016 SNIRF files anew in HDF5 write mode to ensure zero residual recording date or time bytes.
 	- Clarified in README that derivatives/fnirs-montage/ currently covers 12 of the 22 participants from the initial release.
