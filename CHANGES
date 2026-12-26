@@ -1,4 +1,4 @@
-1.0.24	2026-12-26
+1.0.26	2026-12-26
 	- Rebuilt all 22 SNIRF files (including p015 and p016) from scratch into new HDF5 files via value-by-value dataset/attribute creation and verified zero residual raw-byte dates or times.
 	- Documented in README that derivatives/fnirs-montage/ covers 12 of 22 participants from the earlier 12-subject release.
 
