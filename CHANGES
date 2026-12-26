@@ -1,3 +1,6 @@
+1.0.23	2026-12-26
+	- README: corrected the scope. The dataset holds 12 of the 22 recordings in the Figshare deposit, not all of them, and the reason is now given. Added the task timing from the paper, noted that sub-21 has no events file, and corrected the wording on omitted files and replaced dates. No recording changed.
+
 1.0.22	2026-12-26
 	- Replaced HDF5 nirs/metaDataTags/MeasurementDate with placeholder 1985-01-01 and MeasurementTime with placeholder 00:00:00 in all 12 SNIRF recordings without altering signal data, reconciled README overview wording with the Privacy section.
 
