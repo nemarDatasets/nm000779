@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left Knee fNIRS MI Dataset",
-  "description": "Continuous-wave fNIRS recordings of left-knee motor imagery acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm). This BIDS-NIRS conversion contains 12 of the 22 participant recordings from the upstream Figshare deposit. Participants imagined knee flexion and extension following on-screen cues, in a block design with initial rest, three imagery trials and final rest. Derivative quality-control and montage outputs are included.",
-  "methods_description": "Data were acquired on a NIRx NIRSport2 at about 10.17 Hz with 8 sources and 8 detectors (20 source-detector pairs, 40 channels at 760 and 850 nm). The task comprised a 45 s initial rest, three trials of 5 s motor imagery each followed by 10 s rest, and a 45 s final rest. Recordings were converted to SNIRF/BIDS-NIRS with acquisition date and time metadata anonymized.",
+  "description": "Continuous-wave fNIRS recordings from 22 participants (21 healthy adults and one with a right above-knee amputation) performing left-knee motor imagery. Data were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm) while participants imagined knee flexion and extension following on-screen cues. This BIDS-NIRS conversion includes SNIRF recordings, event files, a montage derivative, and a quality-control report.",
+  "methods_description": "Recordings were acquired on a NIRx NIRSport2 at 10.1725 Hz with 8 sources and 8 detectors (20 source-detector pairs, 40 channels at 760 and 850 nm). The paradigm comprised a 45 s initial rest, three trials of 5 s motor imagery each followed by 10 s rest, and a 45 s final rest.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,7 +34,9 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -78,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3e664ea304610fd5365ea002bfc626b708f2686071c0c49c32078498a02d1abd"
+  "source_hash": "a9b9855666a91c1d8c03659cb2432f134703d226bbdf76145cf5515150b83b02"
 }
