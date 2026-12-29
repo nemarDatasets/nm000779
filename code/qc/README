@@ -1,3 +1,5 @@
 # Quality-Control Metadata
 
 Machine-readable channel, recording, and unit summary tables generated during BIDS-NIRS conversion (`channels.json`, `recordings.tsv`, `units.json`).
+
+These tables describe the 12 recordings of the first conversion and use the labels of that version, which do not match the current ones. For the 22 current recordings see `derivatives/neuralreport/`.

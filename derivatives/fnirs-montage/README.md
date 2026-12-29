@@ -11,7 +11,7 @@ fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's t
 - `montages.tsv`: one row per distinct montage (identical probe positions and labels, rounded to 0.1 mm), with its provenance tier, method, number of recordings and hours.
 - `montage_recordings.tsv`: the montage of every recording (`written` = no when its montage has no usable positions).
 - `montages/<montage_id>_channels.tsv`: per-channel table of a montage (columns described in `montages/channels.json`); `montages/<montage_id>_optodes.tsv`: its sources and detectors in fsaverage mm with the nearest standard_1005 position.
-- `sub-*/.../*_space-fsaverage_optodes.tsv` and `*_space-fsaverage_coordsystem.json`: one pair for every raw `*_optodes.tsv`, at the same relative path, with the positions of the montage of the recordings that file describes.
+- `montages/<montage_id>_coordsystem.json`: the coordinate system of that montage.
 
 ## Provenance tiers (column `provenance_tier`)
 
@@ -25,9 +25,7 @@ fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's t
 
 ## This dataset
 
-- Montages written: 1 (T2: 1); hours covered (EEGDash census, readable recordings): 0.61.
-- Heuristic tiers present: none.
-- Raw optodes.tsv files with a fsaverage counterpart: 12; skipped: 0.
-- Recordings: 12; without usable positions: 0.
+- All 22 recordings use the same probe: their optode positions and channel lists are identical. So there is one montage (tier T2, not heuristic) for all of them, and no copy per participant.
+- Recordings: 22; hours covered: 1.1147.
 
 Short channels: `short_channel` is true when the source-detector distance in the recording's own coordinates is below 15 mm.

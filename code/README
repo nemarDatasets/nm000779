@@ -1,3 +1,5 @@
 # Conversion & Processing Code
 
 Reproducible BIDS-NIRS SNIRF conversion configuration and scripts (`code/conversion/`, `code/processing/`, `code/qc/`). Upstream raw archives are cited via `SourceDatasets` in `dataset_description.json`.
+
+The scripts, `summary.json` and `qc/` come from the first conversion, which covered 12 recordings under other labels. The 22 current SNIRF files were rebuilt later; no separate script for that step is included.

@@ -7,12 +7,9 @@
   "Heuristic": false,
   "MontageID": "m2d0a9302da7393b9",
   "MontageChannels": "montages/m2d0a9302da7393b9_channels.tsv",
-  "RecordingsDescribed": 1,
+  "RecordingsDescribed": 22,
   "MontagesAmongRecordings": 1,
-  "SourceOptodesFile": "sub-10/nirs/sub-10_optodes.tsv",
-  "SourceCoordsystemFile": "sub-10/nirs/sub-10_coordsystem.json",
   "SourceNIRSCoordinateSystem": "Other",
-  "SourceRecording": "sub-01/nirs/sub-01_task-motorimagery_nirs.snirf",
   "TransformNativeMmToFsaverageMm": [
     [
       0.999998,
