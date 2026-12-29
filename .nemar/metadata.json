@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left Knee fNIRS MI Dataset",
-  "description": "Continuous-wave fNIRS recordings from 22 participants (21 healthy adults and one with a right above-knee amputation) performing left-knee motor imagery. Participants imagined knee flexion and extension following on-screen cues, with initial and final rest periods and three imagery trials. Data were recorded with a NIRx NIRSport2 system and converted to BIDS-NIRS (SNIRF), with montage and quality-control derivatives.",
-  "methods_description": "Recorded on a NIRx NIRSport2 at about 10.17 Hz with 8 sources and 8 detectors (20 source-detector pairs at 760 and 850 nm, 40 channels). The paradigm comprised a 45 s initial rest, three trials of 5 s motor imagery each followed by 10 s rest, and a 45 s final rest.",
+  "description": "Continuous-wave fNIRS recordings from 22 participants (21 healthy adults and one with a right above-knee amputation) performing left-knee motor imagery. Participants imagined knee flexion and extension following on-screen cues, with initial and final rest periods. Data were acquired on a NIRx NIRSport2 system and converted to BIDS-NIRS with SNIRF files, a fiducial-based montage derivative, and a quality-control report.",
+  "methods_description": "Recorded with a NIRx NIRSport2 (8 sources, 8 detectors, 20 source-detector pairs at 760 and 850 nm, 40 channels, about 10.17 Hz). The paradigm consisted of a 45 s initial rest, three trials of 5 s motor imagery each followed by 10 s rest, and a 45 s final rest.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,7 +34,9 @@
       "term": "lower limb"
     },
     {
-      "term": "amputation"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -78,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "be8e353ecacd4e71826c10366fcdd0500a78ac9f5cec5bb8fe279e132fe705b4"
+  "source_hash": "eb4cd0e68f195bdca5ef397c45246f9c5108bebab89c50375a7005fea778c846"
 }
